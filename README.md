@@ -30,9 +30,8 @@
 
 
 ## Output:
-<img width="1920" height="1080" alt="Screenshot 2026-12-05 151444" src="https://github.com/user-attachments/assets/6d83bad9-783c-4bc7-8c42-4915118bc3b9" />
 <img width="1920" height="1080" alt="Screenshot 2026-12-05 151437" src="https://github.com/user-attachments/assets/24a2e1e2-8a75-46e9-a9f2-2714ba38a42c" />
-
+<img width="1920" height="1080" alt="Screenshot 2026-12-05 151444" src="https://github.com/user-attachments/assets/6d83bad9-783c-4bc7-8c42-4915118bc3b9" />
 
 ### Name:NITHISH S
 ### Register Number: 26018622 
